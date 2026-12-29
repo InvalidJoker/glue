@@ -1,5 +1,5 @@
 [versions]
-kotlinx-serialization-json = "1.11.0"
+kotlinx-serialization-json = "1.13.0"
 kotlinx-coroutines = "1.11.0"
 adventure = "5.2.0"
 
